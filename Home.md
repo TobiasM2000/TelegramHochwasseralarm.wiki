@@ -4,6 +4,8 @@ Bitte hier die Timestamps rein stellen :)
 [Test Link](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/3)
 
 ## Node Red
+[Graphen Prototypen](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/17) - Abgeschlossen
+
 [Datenbank Import/Export NodeRed](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/16) - Sonntag, der 20.02.22
 
 [Graphen entwickeln](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/11) - Sonntag, der 20.02.22
