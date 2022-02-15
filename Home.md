@@ -5,8 +5,11 @@ Bitte hier die Timestamps rein stellen :)
 
 ## Node Red
 [Datenbank Import/Export NodeRed](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/16) - Sonntag, der 20.02.22
+
 [Graphen entwickeln](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/11) - Sonntag, der 20.02.22
+
 [anderen Sensoren einbinden](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/15) - TBD
+
 [Node-RED Dokumentation](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/12) - TBD
 
 
