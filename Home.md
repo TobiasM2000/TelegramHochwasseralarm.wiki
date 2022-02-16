@@ -18,5 +18,5 @@ Bitte hier die Timestamps rein stellen :)
 
 [Node -RED Telegram integration]() - abhängig von Datenbank & Anbindung Sensoren - TBD // MS &  MT
 
-[Node -RED Dashboard]() - abhängig von Datenbank & Anbindung Sensoren - TBD // MS & MT
+[Node -RED Dashboard](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/18) - abhängig von Datenbank & Anbindung Sensoren - TBD // MS & MT
 
