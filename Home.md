@@ -16,7 +16,7 @@ Bitte hier die Timestamps rein stellen :)
 
 [Node-RED Docker installation]() - Freitag, der 11.02.2022
 
-[Node -RED Telegram integration] - abhängig von Datenbank & Anbindung Sensoren - TBD
+[Node -RED Telegram integration] () - abhängig von Datenbank & Anbindung Sensoren - TBD
 
-[Node -RED Dashboard] - abhängig von Datenbank & Anbindung Sensoren - TBD
+[Node -RED Dashboard] () - abhängig von Datenbank & Anbindung Sensoren - TBD
 
