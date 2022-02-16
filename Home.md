@@ -1,7 +1,10 @@
 Bitte hier die Timestamps rein stellen :)
 
-## Überschrift 1
-[Test Link](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/3)
+## [:computer: Hardware/Pi :computer:](https://github.com/TobiasM2000/TelegramHochwasseralarm/milestone/1)
+
+:heavy_check_mark: [Pi für Project-Vorstellung vorbereiten](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/3) - Abgeschlossen
+
+:construction_worker: [Ausfallsicherung](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/6) - in Bearbeitung
 
 ## Node Red
 [Graphen Prototypen](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/17) - Abgeschlossen - Samstag, den 12.02.22
