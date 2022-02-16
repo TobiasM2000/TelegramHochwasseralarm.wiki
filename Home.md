@@ -14,9 +14,9 @@ Bitte hier die Timestamps rein stellen :)
 
 [Node-RED Dokumentation](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/12) - TBD
 
-[Node-RED Docker installation]() - Freitag, der 11.02.2022
+[Node-RED Docker installation](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/7) - Freitag, der 11.02.2022 // MS & MT
 
-[Node -RED Telegram integration]() - abhängig von Datenbank & Anbindung Sensoren - TBD
+[Node -RED Telegram integration]() - abhängig von Datenbank & Anbindung Sensoren - TBD // MS &  MT
 
-[Node -RED Dashboard]() - abhängig von Datenbank & Anbindung Sensoren - TBD
+[Node -RED Dashboard]() - abhängig von Datenbank & Anbindung Sensoren - TBD // MS & MT
 
