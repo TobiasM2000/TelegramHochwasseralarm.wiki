@@ -1,5 +1,3 @@
-Bitte hier die Timestamps rein stellen :)
-
 ## [:computer: Hardware/Pi :computer:](https://github.com/TobiasM2000/TelegramHochwasseralarm/milestone/1)
 
 :heavy_check_mark: [Pi für Project-Vorstellung vorbereiten](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/3) - Abgeschlossen
