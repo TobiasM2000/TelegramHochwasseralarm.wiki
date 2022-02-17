@@ -5,7 +5,7 @@
 :construction_worker: [Ausfallsicherung](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/6) - in Bearbeitung
 
 ## Node Red
-[Graphen Prototypen](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/17) - Abgeschlossen - Samstag, den 12.02.22
+:heavy_check_mark: [Graphen Prototypen](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/17) - Abgeschlossen - Samstag, den 12.02.22
 
 [Datenbank Import/Export NodeRed](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/16) - Sonntag, der 20.02.22
 
