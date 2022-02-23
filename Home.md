@@ -15,9 +15,9 @@
 
 [Node-RED Dokumentation](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/12) - TBD
 
-[Node-RED Docker installation](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/7) - Freitag, der 11.02.2022 // MS & MT
+:heavy_check_mark:[Node-RED Docker installation](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/7) - Freitag, der 11.02.2022 // MS & MT
 IP: 127.0.0.1
 
-[Node -RED Telegram integration](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/19) - abhängig von Datenbank & Anbindung Sensoren - TBD // MS &  MT
+:construction_worker:[Node -RED Telegram integration](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/19) - abhängig von Datenbank & Anbindung Sensoren - TBD // MS &  MT
 
 
