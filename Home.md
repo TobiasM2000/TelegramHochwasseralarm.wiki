@@ -7,9 +7,9 @@
 ## Node Red
 :heavy_check_mark: [Graphen Prototypen](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/17) - Abgeschlossen - Samstag, den 12.02.22
 
-[Datenbank Import/Export NodeRed](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/16) - Sonntag, der 20.02.22
+[Datenbank Import/Export NodeRed](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/16) - Samstag, der 26.02.22
 
-[Graphen entwickeln](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/11) - Sonntag, der 20.02.22
+[Graphen entwickeln](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/11) - Samstag, der 26.02.22
 
 [anderen Sensoren einbinden](https://github.com/TobiasM2000/TelegramHochwasseralarm/issues/15) - TBD
 
